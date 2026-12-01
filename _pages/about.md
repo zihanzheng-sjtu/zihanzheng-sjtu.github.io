@@ -20,6 +20,7 @@ redirect_from:
 <p>I am currently a third-year PhD candidate at <a href="https://mediax.sjtu.edu.cn/">MediaX Lab</a>, <a href="https://cmic.sjtu.edu.cn/EN/Default.aspx">Cooperative Medianet Innovation Center</a>, <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a>, where I am supervised by Prof. Xiaoyun Zhang and Prof. <a href="https://qianghu-huber.github.io/qianghuhomepage/">Qiang Hu</a>. My research focuses on 3D reconstruction and 3D generation.</p>
 
 # 🔥 News
+- *2026.12*: GaussFlaw was accepted to AAAI 2027.
 - *2026.09*: CDGS was accepted to TCSVT 2026.
 - *2026.09*: GenSplatCodec was accepted to TMM 2026.
 - *2026.05*: Won first place in the Dynamic Gaussian Splatting Compression Challenge at ICME 2026.
@@ -29,11 +30,11 @@ redirect_from:
 - *2025.09*: PrismGS was accepted to VCIP 2025.
 - *2025.09*: 4DGCPro was accepted to NeurIPS 2025.
 - *2025.03*: 4DGC was accepted to CVPR 2025.
-- *2024.12*: VRVVC was accepted to AAAI 2025.
 
 <details>
 <summary><strong>Earlier News</strong></summary>
 <div markdown="1">
+- *2024.12*: VRVVC was accepted to AAAI 2025.
 - *2024.10*: Attended ACM MM 2024 and gave an oral presentation.
 - *2024.08*: HPC was accepted to ACM MM 2024 as an oral presentation.
 - *2024.06*: JointRF was accepted to ICIP 2024 and was recognized among the **top 5% of accepted papers**.
@@ -43,6 +44,17 @@ redirect_from:
 
 
 # 📝 Publications 
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/gaussflaw.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[GaussFlaw: Fine-Grained Perceptual Diagnosis for 3D Gaussian Splatting](https://arxiv.org/abs/2611.02767)
+
+Shaocheng Shen<sup>*</sup>, **Zihan Zheng**<sup>*</sup>, Kejin Li, Lu liu, Xiaoyun Zhang, [Qiang Hu](https://qianghu-huber.github.io/qianghuhomepage/), [Wenjun Zhang](https://icisee.sjtu.edu.cn/jiaoshiml/497.html) 
+
+</div>
+</div>
+
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">TCSVT 2026</div><img src='images/cdgs.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
